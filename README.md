@@ -26,6 +26,10 @@ Este espaço foi criado para:
    - componentes usados;
    - como montar/testar.
 
+## Testes
+
+Os códigos deste repositório precisam ser testados no **Tinkercad**, para validar a montagem dos circuitos e verificar se o funcionamento está correto antes do uso em protótipos físicos.
+
 ## Padrão de nome dos arquivos
 
 Para manter consistência, prefira:
